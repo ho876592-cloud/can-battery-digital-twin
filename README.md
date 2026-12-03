@@ -131,6 +131,72 @@ Virtual CAN replay is not paced in real time.
 
 SOH is currently represented by a fixed simulated value
 of 100%, rather than an estimated degradation state.
+## Installation and Execution
+
+### Prerequisites
+
+- Python 3.13 (tested environment)
+- Git
+- Internet connection for dependency installation
+
+No physical CAN hardware or MATLAB installation is required
+to execute the Python pipeline using the provided simulation data.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ho876592-cloud/can-battery-digital-twin.git
+cd can-battery-digital-twin
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Execute the CAN pipeline
+
+```bash
+python src/pipeline.py
+```
+
+The pipeline encodes simulated battery measurements into
+virtual CAN frames, decodes the signals using the DBC file
+and stores the measurements in an SQLite database.
+
+Expected results:
+
+- CSV samples: 601
+- CAN frames processed: 1202
+- SQLite records: 601
+- Simulation duration: 600 seconds
+- Missing values: 0
+
+Note: The pipeline automatically regenerates
+`data/battery_full.db` on each execution, replacing
+the previous simulation database.
+
+### 4. Launch the monitoring dashboard
+
+```bash
+python -m streamlit run src/dashboard.py
+```
+
+Open the local dashboard in your browser:
+
+http://localhost:8501
+
+### Verification Status
+
+The Python pipeline was successfully executed from a
+fresh GitHub clone in Google Colab.
+
+The verification confirmed successful dependency installation,
+virtual CAN communication, DBC-based signal decoding,
+SQLite data storage and database completeness.
+
+Verification is limited to simulated operating conditions.
 ## 7. Development Roadmap
 
 ### Phase 1 — Battery Digital Twin
