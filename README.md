@@ -143,7 +143,7 @@ of 100%, rather than an estimated degradation state.
 - [x] SQLite time-series storage
 - [x] Rule-based battery fault detection
 - [x] Streamlit monitoring dashboard
-- [ ] Independent SOC estimator verification and integration
+- [X] Independent SOC estimator verification and integration
 
 ### Phase 2 — Requirements Engineering
 
