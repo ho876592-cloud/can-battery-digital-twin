@@ -1,0 +1,6 @@
+python-can
+cantools
+pandas
+numpy
+streamlit
+plotly
