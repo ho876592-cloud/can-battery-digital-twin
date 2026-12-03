@@ -81,8 +81,6 @@ The model generates 601 simulated measurements stored in `data/battery_simulatio
 
 ## 6. Technologies
 
-## 6. Technologies
-
 ### Implemented
 
 - MATLAB/Simulink — Electrical and thermal battery modelling
@@ -103,7 +101,7 @@ The model generates 601 simulated measurements stored in `data/battery_simulatio
 - UDS (ISO 14229) — Simulated automotive diagnostic communication
 - Vector CANoe — Optional CAN simulation and verification
 
-## CAN Communication and Interface Specification
+## 7. CAN Communication and Interface Specification
 
 The project uses virtual Classical CAN communication with
 standard 11-bit identifiers and DBC-based signal definitions.
@@ -131,7 +129,7 @@ Virtual CAN replay is not paced in real time.
 
 SOH is currently represented by a fixed simulated value
 of 100%, rather than an estimated degradation state.
-## Installation and Execution
+## 8. Installation and Execution
 
 ### Prerequisites
 
@@ -197,7 +195,7 @@ virtual CAN communication, DBC-based signal decoding,
 SQLite data storage and database completeness.
 
 Verification is limited to simulated operating conditions.
-## 7. Development Roadmap
+## 9. Development Roadmap
 
 ### Phase 1 — Battery Digital Twin
 
@@ -252,7 +250,7 @@ Verification is limited to simulated operating conditions.
 - [ ] Final technical report
 - [ ] Optional Vector CANoe and hardware integration
 
-## 8. Repository Structure
+## 10. Repository Structure
 
 ```text
 can-battery-digital-twin/
@@ -291,7 +289,7 @@ can-battery-digital-twin/
 └── README.md
 ```
 
-## 9. Engineering Disclaimer
+## 11. Engineering Disclaimer
 This project is an educational automotive engineering
 portfolio project based on simulated battery data.
 
